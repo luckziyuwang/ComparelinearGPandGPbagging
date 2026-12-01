@@ -1,0 +1,3 @@
+algorithm,n,m,sigma,seed,z,test_mse,runtime,recovered,conv_iter,weight_hamming,n_nodes
+Linear GP,20,1000,1.0,14,119,0.0,0.22530369833111763,True,100,0,
+GP Bagging,20,1000,1.0,14,,0.10151281639556678,1001.4011338427663,,,,24064

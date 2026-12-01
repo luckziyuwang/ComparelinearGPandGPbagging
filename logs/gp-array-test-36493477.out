@@ -1,0 +1,9 @@
+Starting array_task test on c602.oscer.ou.edu
+Start time: Sat Nov 28 03:29:12 PM CST 2026
+Python 3.13.5
+Loaded 2 existing results from results/full_experiment/config_299.csv.
+Task 299: n=20, m=1000, sigma=4.0, seed=19
+Skipping completed Linear GP.
+Skipping completed GP Bagging.
+Task 299 complete.
+End time: Sat Nov 28 03:29:49 PM CST 2026

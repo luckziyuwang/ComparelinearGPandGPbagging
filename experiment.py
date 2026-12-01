@@ -382,10 +382,11 @@ def run_experiments(
 
 if __name__ == '__main__':
 
-    # Full experiment configuration.
+    # Small pilot experiment configuration.
     results = run_experiments(
         n=20,
         sigma_list=[0.0], #, 0.5, 1.0, 2.0, 4.0],
         m_list=[200], #, 500, 1000],
         n_seeds=1, #20,
+        filename='results/sooner_pilot.csv',
     )

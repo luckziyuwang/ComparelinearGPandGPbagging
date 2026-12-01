@@ -1,0 +1,5 @@
+
+Container param: el9hw
+Using container image: none
+
+slurmstepd: error: *** JOB 36497408 ON c600 CANCELLED AT 2026-11-28T19:08:14 ***

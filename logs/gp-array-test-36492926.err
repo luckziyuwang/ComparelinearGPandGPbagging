@@ -1,0 +1,14 @@
+
+Container param: el9hw
+Using container image: none
+
+flatpak: /opt/oscer/software-el9/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/libostree-1.so.1)
+flatpak: /opt/oscer/software-el9/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/librpmio.so.9)
+Traceback (most recent call last):
+  File "/home/oucs4323017/ComparelinearGPandGPbagging/run_array_task.py", line 165, in <module>
+    run_task(task_id)
+    ~~~~~~~~^^^^^^^^^
+  File "/home/oucs4323017/ComparelinearGPandGPbagging/run_array_task.py", line 59, in run_task
+    filename = OUTPUT_DIR / f'config_{task_id:03d}.csv'
+               ^^^^^^^^^^
+NameError: name 'OUTPUT_DIR' is not defined. Did you mean: 'OUTUT_DIR'?

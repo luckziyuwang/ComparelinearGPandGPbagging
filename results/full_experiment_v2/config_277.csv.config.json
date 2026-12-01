@@ -1,0 +1,17 @@
+{
+    "n": 20,
+    "sigma_list": [
+        4.0
+    ],
+    "m_list": [
+        500
+    ],
+    "n_seeds": 1,
+    "c_sample": 2.0,
+    "max_iter": 4000,
+    "test_size": 2000,
+    "mse_thresh": 0.1,
+    "rng_base": 1742,
+    "task_id": 277,
+    "seed": 17
+}

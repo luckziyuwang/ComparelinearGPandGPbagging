@@ -1,0 +1,24 @@
+Starting experiment on c601.oscer.ou.edu
+Start time: Sat Nov 28 03:17:15 PM CST 2026
+Python version:
+Python 3.13.5
+Running pilot experiment...
+Loaded 2 existing results from results/sooner_pilot.csv.
+
+Linear GP vs. GP Bagging
+n=20, max_iter=4000, seeds=1
+Noise levels: [0.0]
+Training sizes: [200]
+Total algorithm runs: 2
+Already completed: 2
+Remaining: 0
+
+Skipping completed Linear GP: sigma=0.0, m=200, seed=0
+Skipping completed GP Bagging: sigma=0.0, m=200, seed=0
+Progress: 2/2 algorithm runs (100.0%)
+
+All experiments complete!
+New algorithm runs this session: 0
+Total saved algorithm runs: 2
+Results: results/sooner_pilot.csv
+End time: Sat Nov 28 03:17:54 PM CST 2026
