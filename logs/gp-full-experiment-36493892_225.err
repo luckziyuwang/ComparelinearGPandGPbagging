@@ -1,0 +1,6 @@
+
+Container param: el9hw
+Using container image: none
+
+flatpak: /opt/oscer/software-el9/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/libostree-1.so.1)
+flatpak: /opt/oscer/software-el9/OpenSSL/3/lib/libcrypto.so.3: version `OPENSSL_3.4.0' not found (required by /lib64/librpmio.so.9)

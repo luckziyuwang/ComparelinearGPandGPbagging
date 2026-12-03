@@ -1,0 +1,10 @@
+Starting array_task test on c601.oscer.ou.edu
+Start time: Sat Nov 28 02:49:41 PM CST 2026
+Python 3.13.5
+Task 299: n=20, m=1000, sigma=4.0, seed=19
+Running Linear GP...
+Linear GP: MSE=6.142000, runtime=0.20s
+Running GP Bagging...
+GP Bagging: MSE=0.727167, runtime=943.08s
+Task 299 complete.
+End time: Sat Nov 28 03:05:31 PM CST 2026

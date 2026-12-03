@@ -1,0 +1,20 @@
+=========================
+GP experiment task starting
+Array job ID: 36493892
+Task ID: 157
+Compute node: c600.oscer.ou.edu
+Start time: Sat Nov 28 08:27:04 PM CST 2026
+=========================
+Python version:
+Python 3.13.5
+Running experiment configuration...
+Task 157: n=20, m=500, sigma=1.0, seed=17
+Running Linear GP...
+Linear GP: MSE=0.000000, runtime=0.20s
+Running GP Bagging...
+GP Bagging: MSE=0.259643, runtime=1090.93s
+Task 157 complete.
+=========================
+Task completed successfully
+End time: Sat Nov 28 08:45:22 PM CST 2026
+=========================

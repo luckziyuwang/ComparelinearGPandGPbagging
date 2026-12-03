@@ -1,0 +1,20 @@
+=========================
+GP experiment task starting
+Array job ID: 36493892
+Task ID: 43
+Compute node: c599.oscer.ou.edu
+Start time: Sat Nov 28 05:07:17 PM CST 2026
+=========================
+Python version:
+Python 3.13.5
+Running experiment configuration...
+Task 43: n=20, m=1000, sigma=0.0, seed=3
+Running Linear GP...
+Linear GP: MSE=0.000000, runtime=0.19s
+Running GP Bagging...
+GP Bagging: MSE=0.010570, runtime=1370.60s
+Task 43 complete.
+=========================
+Task completed successfully
+End time: Sat Nov 28 05:30:14 PM CST 2026
+=========================

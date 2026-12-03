@@ -39,31 +39,41 @@ def add_gaussian_noise(y_clean:np.ndarray, sigma: float, rng: np.random.Generato
     return y_clean + rng.normal(loc=0.0, scale=sigma, size=y_clean.shape)
 
 
+
 def make_dataset(n: int, m: int, test_size: int, sigma: float, seed: int):
-    """Generate a dataset with noisy training targets and clean test targets."""
-    rng = np.random.default_rng(seed)
+    """Generate noisy training targets and clean test targets.
 
-    # Generate the true target function
-    w_opt = make_target(n, rng)
+    Separate random generators ensure that changing m or sigma does not
+    change the target function or clean test set.
+    """
+    # Create independent random streams for each dataset component.
+    seed_sequence = np.random.SeedSequence(seed)
+    target_seed, train_seed, test_seed, noise_seed = seed_sequence.spawn(4)
 
-    # Generate training inputs and their clean target values
-    X_train = generate_bitstrings(n, m, rng)
+    target_rng = np.random.default_rng(target_seed)
+    train_rng = np.random.default_rng(train_seed)
+    test_rng = np.random.default_rng(test_seed)
+    noise_rng = np.random.default_rng(noise_seed)
+
+    # Generate the true target function.
+    w_opt = make_target(n, target_rng)
+
+    # Generate training inputs and their clean target values.
+    X_train = generate_bitstrings(n, m, train_rng)
     y_clean_train = f_opt(X_train, w_opt)
 
-    # Generate the clean test set before generating noise
-    X_test = generate_bitstrings(n, test_size, rng)
+    # Generate the clean test set independently of training size.
+    X_test = generate_bitstrings(n, test_size, test_rng)
     y_test = f_opt(X_test, w_opt)
 
-    # Generate the noise even when sigma is zero
-    # Keeps random number sequence consistent across noise levels
-    noise = rng.normal(loc=0.0, scale=1.0, size=m)
+    # Generate standard-normal noise independently of sigma.
+    noise = noise_rng.normal(loc=0.0, scale=1.0, size=m)
     y_train = y_clean_train + sigma * noise
 
-
     return SyntheticDataset(
-        w_opt = w_opt,
-        X_train = X_train,
-        y_train = y_train,
-        X_test = X_test,
-        y_test = y_test,
+        w_opt=w_opt,
+        X_train=X_train,
+        y_train=y_train,
+        X_test=X_test,
+        y_test=y_test,
     )

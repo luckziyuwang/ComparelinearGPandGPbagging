@@ -1,0 +1,204 @@
+
+======================================================================
+m=200, sigma=1.0, seed=14
+Dataset seed: 1442
+Bagging seed: 2001442
+======================================================================
+
+Original test MSE: 115344
+Recomputed test MSE: 115344
+Runtime: 726.83 seconds
+Ensemble nodes: 19040
+
+--- Prediction statistics ---
+Non-finite predictions: 0
+Target min/max: -6 / 9
+Prediction min/max: -6.18209 / 2649.15
+Mean prediction: 45.8038
+Prediction standard deviation: 336.669
+Maximum absolute prediction: 2649.15
+
+--- Error statistics ---
+Non-finite errors: 0
+Mean absolute error: 44.0948
+Maximum absolute error: 2645.73
+
+Absolute error percentiles:
+   50.0%: 0.397531
+   90.0%: 1.0371
+   99.0%: 2643.64
+   99.9%: 2645.27
+  100.0%: 2645.73
+
+Squared error percentiles:
+   50.0%: 0.158031
+   90.0%: 1.07559
+   99.0%: 6.98885e+06
+   99.9%: 6.99744e+06
+  100.0%: 6.99989e+06
+
+--- Ten worst test examples ---
+Index       Target       Prediction       Absolute error
+ 1103            -1          2644.7          2645.7
+ 1238             0          2645.5          2645.5
+   25             3          2648.3          2645.3
+ 1655             1          2645.8          2644.8
+ 1557             3          2647.7          2644.7
+ 1583             3          2647.6          2644.6
+  750             2          2646.5          2644.5
+ 1307             2          2646.5          2644.5
+  177             2          2646.4          2644.4
+ 1365             2          2646.3          2644.3
+
+======================================================================
+m=200, sigma=2.0, seed=12
+Dataset seed: 1242
+Bagging seed: 2001242
+======================================================================
+
+Original test MSE: 1.46307e+07
+Recomputed test MSE: 1.46307e+07
+Runtime: 949.89 seconds
+Ensemble nodes: 23463
+
+--- Prediction statistics ---
+Non-finite predictions: 0
+Target min/max: -10 / 4
+Prediction min/max: -33922.8 / 5.4785
+Mean prediction: -574.03
+Prediction standard deviation: 3782.36
+Maximum absolute prediction: 33922.8
+
+--- Error statistics ---
+Non-finite errors: 0
+Mean absolute error: 572.25
+Maximum absolute error: 33915.9
+
+Absolute error percentiles:
+   50.0%: 0.999939
+   90.0%: 2.4453
+   99.0%: 33911.1
+   99.9%: 33915.1
+  100.0%: 33915.9
+
+Squared error percentiles:
+   50.0%: 0.999878
+   90.0%: 5.9795
+   99.0%: 1.14996e+09
+   99.9%: 1.15024e+09
+  100.0%: 1.15029e+09
+
+--- Ten worst test examples ---
+Index       Target       Prediction       Absolute error
+ 1108            -5          -33921           33916
+  206            -6          -33921           33915
+ 1161            -7          -33922           33915
+  402            -7          -33922           33915
+ 1907            -6          -33921           33915
+ 1665            -7          -33922           33915
+  499            -5          -33920           33915
+ 1529            -2          -33916           33914
+ 1536            -6          -33920           33914
+ 1513            -6          -33920           33914
+
+======================================================================
+m=200, sigma=4.0, seed=12
+Dataset seed: 1242
+Bagging seed: 2001242
+======================================================================
+
+Original test MSE: 4.96598e+10
+Recomputed test MSE: 4.96598e+10
+Runtime: 857.01 seconds
+Ensemble nodes: 22804
+
+--- Prediction statistics ---
+Non-finite predictions: 0
+Target min/max: -10 / 4
+Prediction min/max: -9.96591e+06 / 5.29177
+Mean prediction: -5003.71
+Prediction standard deviation: 222789
+Maximum absolute prediction: 9.96591e+06
+
+--- Error statistics ---
+Non-finite errors: 0
+Mean absolute error: 5002.77
+Maximum absolute error: 9.9659e+06
+
+Absolute error percentiles:
+   50.0%: 1.71404
+   90.0%: 4.35585
+   99.0%: 12.8586
+   99.9%: 7062.15
+  100.0%: 9.9659e+06
+
+Squared error percentiles:
+   50.0%: 2.93794
+   90.0%: 18.9734
+   99.0%: 165.349
+   99.9%: 4.99235e+07
+  100.0%: 9.93192e+13
+
+--- Ten worst test examples ---
+Index       Target       Prediction       Absolute error
+ 1874            -9     -9.9659e+06      9.9659e+06
+ 1054            -6          -14102           14096
+ 1730            -6         -7061.1          7055.1
+  585            -4         -7056.1          7052.1
+  395            -5         -7056.6          7051.6
+ 1672            -5         -43.616          38.616
+  264            -7         -28.869          21.869
+ 1129            -6         -23.587          17.587
+ 1830            -5         -22.282          17.282
+ 1803            -3         -19.765          16.765
+
+======================================================================
+m=200, sigma=4.0, seed=8
+Dataset seed: 842
+Bagging seed: 2000842
+======================================================================
+
+Original test MSE: 5.33749e+08
+Recomputed test MSE: 5.33749e+08
+Runtime: 991.29 seconds
+Ensemble nodes: 23411
+
+--- Prediction statistics ---
+Non-finite predictions: 0
+Target min/max: -8 / 5
+Prediction min/max: -21987 / 252440
+Mean prediction: 3059.31
+Prediction standard deviation: 22899.1
+Maximum absolute prediction: 252440
+
+--- Error statistics ---
+Non-finite errors: 0
+Mean absolute error: 3326.46
+Maximum absolute error: 252446
+
+Absolute error percentiles:
+   50.0%: 1.40101
+   90.0%: 4.07873
+   99.0%: 75650.3
+   99.9%: 234349
+  100.0%: 252446
+
+Squared error percentiles:
+   50.0%: 1.96283
+   90.0%: 16.6361
+   99.0%: 5.8722e+09
+   99.9%: 5.49195e+10
+  100.0%: 6.37288e+10
+
+--- Ten worst test examples ---
+Index       Target       Prediction       Absolute error
+  143            -6      2.5244e+05      2.5245e+05
+ 1041            -4      2.3435e+05      2.3435e+05
+ 1395            -3      2.3435e+05      2.3435e+05
+  365            -3       2.334e+05       2.334e+05
+  783            -3       2.334e+05       2.334e+05
+ 1644            -3       2.334e+05       2.334e+05
+  118            -7      2.3339e+05       2.334e+05
+ 1862            -5      2.1625e+05      2.1625e+05
+  460            -3       2.153e+05       2.153e+05
+    0             0       2.153e+05       2.153e+05

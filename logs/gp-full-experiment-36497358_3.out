@@ -1,0 +1,19 @@
+=========================
+GP experiment task starting
+Array job ID: 36497358
+Task ID: 3
+Compute node: c596.oscer.ou.edu
+Start time: Sat Nov 28 07:07:02 PM CST 2026
+=========================
+Python version:
+Python 3.13.5
+Running experiment configuration...
+Loaded 2 existing results from results/full_experiment_v2/config_003.csv.
+Task 3: n=20, m=200, sigma=0.0, seed=3
+Skipping completed Linear GP.
+Skipping completed GP Bagging.
+Task 3 complete.
+=========================
+Task completed successfully
+End time: Sat Nov 28 07:07:07 PM CST 2026
+=========================
